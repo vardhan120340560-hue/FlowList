@@ -1,0 +1,9 @@
+{
+  "appId": "com.flowlist.app",
+  "appName": "FlowList",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#000000"
+  }
+}
